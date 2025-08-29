@@ -1,0 +1,131 @@
+.top-container{
+    background-color: #096B68;
+    padding-top: 100px;
+    position: relative;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #FFFBDE;
+    text-align: center;
+}
+h1{
+      font-family: "Sacramento", cursive;
+      color: #FFFBDE;
+      font-size: 5.625rem;
+      margin: 50px auto 0 auto;
+      padding-top: 20px;
+}
+h2{
+    padding: 10px;
+    font-family: "Poiret One", sans-serif;
+    color: #096B68;
+    font-size: 2.5rem;
+}
+h3{
+    padding: 20px;
+    font-family: "Poiret One", sans-serif;
+    color: #096B68;
+}
+.top-cloud{
+    left: 300px;
+    position: relative;
+}
+.bottom-cloud{
+    position: relative;
+    bottom: 250px;
+}
+p{
+    color: #096B68;
+    font-family: "Poiret One", sans-serif;
+}
+#para{
+    color: #FFFBDE;
+}
+.man-image{
+    width: 200px;
+    margin-top: 20px;
+}
+hr{
+    border: 7px dotted;
+    border-top: 0;
+    border-right: 0;
+    border-left: 0;
+    width: 100px;
+    color: #096B68;
+    padding: 20px;
+    text-align: center;
+}
+.middle-container{
+    padding-top: 30px;
+    margin: 50px auto;
+    text-align: center;
+    position: relative;
+
+}
+.coding{
+    width: 100px;
+    float: left;
+    margin-right: 30px;
+   
+}
+.skill-row{
+    margin: 100px auto;
+    width: 50%;
+    text-align: left;
+}
+
+.writing{
+    width: 100px;
+    float: right;
+    margin-left: 30px;
+}
+.skill-row2{
+    margin: 100px auto;
+    width: 50%;
+    text-align: right;
+}
+.bottom-container{
+    background-color: #096B68;
+    padding: 50px 0 20px;
+    margin: auto;
+}
+a{
+    text-decoration: none;
+    padding:50px;
+    color: #FFFBDE;
+}
+nav{
+    text-align: right;
+    height: 100px;
+    background-color: #ffffff;
+}
+ul{
+
+}
+li{
+    text-align: left;
+    text-decoration: none;
+    display: inline-block;
+}
+nav a{
+    text-align: center;
+    color: #096B68;
+    text-decoration: none;
+    float: left;
+    font-weight: bold;
+    font-family: "Poiret One", sans-serif;
+
+}
+.logo{
+    width: 100px;
+    height: 70px;
+    float: left;
+    text-align: center;
+    position: relative;
+    top: 20px;
+    left: 100px;
+}
+.card1{
+    display: inline-block;
+}

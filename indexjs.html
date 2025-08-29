@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <button id="red" onclick="login_Button()">Login</button> <button id="blue" onclick="log_out()">Log Out</button>
+    <h1 id="welcome"></h1> 
+    
+
+
+    <script>
+        // document.getElementById("red").innerHTML="Hello Everyone
+        function login_Button(){
+            var details=prompt("Who are You")
+            document.getElementById("welcome").innerHTML="welcome " + details
+
+        }
+        function log_out(){
+            var out
+            document.getElementById("welcome").innerHTML="You are now Logged out"
+        }
+    </script>
+</body>
+</html>

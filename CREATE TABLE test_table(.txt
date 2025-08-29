@@ -1,0 +1,34 @@
+CREATE TABLE test_table(
+    name VARCHAR(255),
+    age INT(255),
+    gender ENUM("male", "female"),
+    class VARCHAR(255),
+    address VARCHAR(500),
+    phone VARCHAR(255)
+
+)
+CREATE TABLE student(
+    student_id VARCHAR(255),
+    first_name VARCHAR(255),
+    last_name VARCHAR(255),
+    student_level ENUM("100", "200", "300", "400", "500"),
+    department ENUM("computer science", "electrical engineering", "medicine and surgery", "law", "accounting", "banking and finance", "science laboratory technology", "nursing science", "mass communication", "microbiology")
+)
+INSERT INTO student
+VALUES ("2", "Ngozi", "Amadi", "100", "nursing science");
+INSERT INTO student
+VALUES ("3", "Tosin", "Mustapha", "300", "science laboratory technology");
+INSERT INTO student
+VALUES ("4", "Emmanuel", "Agbalu", "500", "law");
+INSERT INTO student
+VALUES ("5", "Ebenezer", "chinelu", "100", "mass communication");
+INSERT INTO student
+VALUES ("6", "Aliyu", "huissani", "400", "microbiology");
+INSERT INTO student
+VALUES ("7", "Zainab", "Audu", "200", "medicine and surgery");
+INSERT INTO student
+VALUES ("8", "Jeremiah", "Terwase", "500", "electrical engineering");
+INSERT INTO student
+VALUES ("9", "Uchechukwu", "Ameachi", "400", "accounting");
+INSERT INTO student
+VALUES ("10", "Arogundade", "Kennedy", "300", "banking and finance");

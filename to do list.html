@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+</head>
+<body>
+    <h1>To Do List</h1>
+    <input type="text" id="info">
+    <button onclick="add()">Add</button>
+
+    <ul>
+        <li id="listing"></li>
+    </ul>
+
+    <script>
+        var todos= [ 
+            {task:"to wash clothes", completed: false},
+            {task:"to clean", completed: false},
+            {task:"to get gloceries", completed: false},
+            {task:"to work out", completed:false},
+            {task:"to read a book", completed: false},
+            {task:"to study for 2 hours", completed: false},
+    ]
+
+    todos.forEach(function(todo){
+        const list=document.createElement("li")
+       var li = document.getElementById("listing").appendChild(list)
+       li.textContent = todo.task
+    })
+
+    
+    function add(){
+        var new_task = document.getElementById("info").value
+        todos.push(
+            {task: new_task, completed:false})
+        showToDo()
+
+    }
+
+    function showToDo(){
+
+        var li = document.getElementById(`listing`)
+        li.innerHTML=""
+    todos.forEach(function(todo){
+        const list=document.createElement("li")
+       list.textContent = todo.task
+       li.appendChild(list)
+    })
+
+    }
+
+    </script>
+</body>
+</html>
